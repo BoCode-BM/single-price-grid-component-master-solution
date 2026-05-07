@@ -1,0 +1,99 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as m;
+
+body {
+  background: $teal-100;
+}
+
+.grid {
+  padding-inline: 3rem;
+}
+
+.grid__item {
+  @include m.p(2rem, 2.5rem);
+}
+
+.grid__join {
+  background: #fff;
+
+  h2 {
+    color: $teal-500;
+    margin-bottom: $sp-md;
+    font-weight: $fw-700;
+  }
+}
+
+.grid__join-day {
+  color: $green-400;
+  font-weight: $fw-700;
+  margin-bottom: $sp-md;
+  font-size: 1.6rem;
+}
+
+.grid__join-description {
+  color: $gray-500;
+  font-weight: $fw-400;
+  margin-bottom: $sp-sm;
+}
+
+.grid__subs {
+    display: flex;
+    flex-direction: column;
+  background: $teal-500;
+
+  h2 {
+    color: $teal-100;
+    margin-bottom: $sp-sm;
+    font-weight: $fw-700;
+    font-size: 1.9rem;
+  }
+}
+
+.grid__subs-price {
+  display: flex;
+  align-items: center;
+  gap: $sp-sm;
+
+  b {
+    font-size: 3.2rem;
+    color: $teal-100;
+  }
+
+  span {
+    color: $gray-600;
+  }
+}
+
+.grid__subs-description {
+    color: $teal-100;
+    font-size: 1.6rem;
+    margin-bottom: $sp-md;
+}
+
+.grid__subs-btn {
+    color: #fff;
+    padding: 1.4rem;
+    text-align: center;
+    background: $green-400;
+    font-size: 1.6rem;
+    font-weight: $fw-700;
+    border-radius: 0.8rem;
+    box-shadow: 0 9px 10px #0000003a;
+    margin-bottom: 1rem;
+}
+
+.grid__us {
+    background: $teal-400;
+
+    p {
+        color: $gray-600;
+    }
+}
+
+.grid__us-title {
+    color: #fff;
+    font-weight: $fw-700;
+    font-size: 1.8rem;
+    margin-bottom: $sp-md;
+}
+

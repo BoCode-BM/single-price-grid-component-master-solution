@@ -1,0 +1,38 @@
+/* =================== PRIMARY ======================= */
+
+$teal-500: hsl(179, 62%, 43%);
+$teal-400: hsl(179, 62%, 47%);
+$green-400: hsl(71, 73%, 54%);
+
+/* =================== NEUTRE ======================= */
+
+$teal-100: hsl(204, 43%, 93%);
+$gray-500: hsl(218, 22%, 67%);
+$gray-600: hsl(218, 36%, 93%);
+
+/* =================== TYPO ======================= */
+
+@font-face {
+  font-family: "Karla";
+  src: url(/public/fonts/Karla-VariableFont_wght.ttf);
+}
+
+$fs-sm: 1rem;
+$fs-md: 1.6rem;
+$fs-md: 2.4rem;
+$fs-md: 3.2rem;
+
+$fw-400: 400;
+$fw-700: 700;
+
+/* =================== SPACING ======================= */
+
+$sp-sm: 1rem;
+$sp-md: 2rem;
+$sp-lg: 3rem;
+$sp-xl: 4rem;
+
+/* =================== WIDTH ======================= */
+
+$w-mobile: 375px;
+$w-desktop: 1440px;

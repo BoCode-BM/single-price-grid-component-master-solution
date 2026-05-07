@@ -1,0 +1,36 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+body {
+  width: 100%;
+  min-height: 100vh;
+
+  @include m.flex;
+}
+
+.container {
+  width: 100%;
+  max-width: v.$w-mobile;
+}
+
+.grid {
+  @include m.grid;
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: v.$w-desktop;
+    margin: 0 auto;
+  }
+
+  .grid {
+    width: 100%;
+    max-width: 610px;
+    margin: 0 auto;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid__join {
+    grid-area:  1 / 1 / 2 / 3;
+  }
+}
